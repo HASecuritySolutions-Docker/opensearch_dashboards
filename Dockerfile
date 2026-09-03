@@ -1,4 +1,4 @@
-FROM opensearchproject/opensearch-dashboards:3.7.0
+FROM opensearchproject/opensearch-dashboards:3.8.0
 MAINTAINER Justin Henderson justin@hasecuritysolutions.com
 
 USER root
